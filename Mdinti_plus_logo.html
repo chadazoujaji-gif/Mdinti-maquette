@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mdinti + — Maquette</title>
+    <link rel="stylesheet" href="style_logo.css" />
+  </head>
+  <body>
+    <!-- ADMIN DASHBOARD -->
+    <section class="dashboard">
+      <aside class="sidebar">
+        <div class="brand sidebrand">
+          <img class="brand-logo logo-white" src="logo-blanc.png" alt="Mdinti + Rabat" />
+        </div>
+        <nav>
+          <a class="selected">⌂ Tableau de bord</a><a>♟ Gestion des citoyens</a
+          ><a>🛡 Gestion des agents</a><a>▦ Catégories</a
+          ><a>▣ Réclamations <em>12</em></a
+          ><a>▥ Statistiques</a><a>📍 Carte des problèmes</a><a>⚙ Paramètres</a
+          ><a>⇥ Déconnexion</a>
+        </nav>
+      </aside>
+      <main class="dashmain">
+        <header class="dashhead">
+          <div>
+            <h1>▣ Tableau de bord</h1>
+            <p>Vue d'ensemble de la plateforme</p>
+          </div>
+          <span class="date">📅 Aujourd'hui : 26 Novembre 2026</span>
+        </header>
+        <div class="metric-grid">
+          <article class="metric">
+            <span class="metric-icon blue">▤</span>
+            <div><b>1 250</b><small>Total réclamations</small></div>
+            <span class="up">↑ +12%</span>
+          </article>
+          <article class="metric">
+            <span class="metric-icon green">✓</span>
+            <div><b>980</b><small>Résolues</small></div>
+            <span class="up">↑ +15%</span>
+          </article>
+          <article class="metric">
+            <span class="metric-icon orange">◷</span>
+            <div><b>270</b><small>En cours</small></div>
+            <span class="down">↓ -5%</span>
+          </article>
+          <article class="metric">
+            <span class="metric-icon purple">♟</span>
+            <div><b>8 500</b><small>Citoyens inscrits</small></div>
+            <span class="up">↑ +8%</span>
+          </article>
+        </div>
+        <div class="admin-grid">
+          <article class="panel">
+            <h2>▥ Statistiques des réclamations</h2>
+            <div class="chart">
+              <div class="chart-lines">
+                <i style="height: 25%"></i><i style="height: 60%"></i
+                ><i style="height: 48%"></i><i style="height: 70%"></i
+                ><i style="height: 63%"></i><i style="height: 83%"></i
+                ><i style="height: 92%"></i>
+              </div>
+              <div class="chart-labels">
+                <span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span
+                ><span>Ven</span><span>Sam</span><span>Dim</span>
+              </div>
+            </div>
+          </article>
+          <article class="panel">
+            <h2>📍 Répartition par catégorie</h2>
+            <div class="chart-row">
+              <div class="donut"></div>
+              <ul class="legend">
+                <li>🔵 Voirie <b>30%</b></li>
+                <li>🟠 Éclairage <b>25%</b></li>
+                <li>🟢 Propreté <b>20%</b></li>
+                <li>🟣 Eau <b>15%</b></li>
+                <li>Autres <b>10%</b></li>
+              </ul>
+            </div>
+          </article>
+          <article class="panel">
+            <h2>Carte des problèmes</h2>
+            <div class="map-placeholder">
+              <span>📍</span><span>📍</span><span>📍</span><span>📍</span
+              ><span>📍</span><b>🗺️ Hay Riad</b>
+            </div>
+          </article>
+        </div>
+        <article class="panel table-panel">
+          <h2>▤ Dernières réclamations</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Catégorie</th>
+                <th>Description</th>
+                <th>Localisation</th>
+                <th>Statut</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#1250</td>
+                <td>💡 Éclairage</td>
+                <td>Lampe en panne</td>
+                <td>Hay Riad</td>
+                <td><span class="status pending">En cours</span></td>
+                <td>18/11/2026</td>
+              </tr>
+              <tr>
+                <td>#1249</td>
+                <td>🗑 Déchets</td>
+                <td>Dépôt sauvage</td>
+                <td>Agdal</td>
+                <td><span class="status done">Résolue</span></td>
+                <td>17/11/2026</td>
+              </tr>
+              <tr>
+                <td>#1248</td>
+                <td>🚧 Voirie</td>
+                <td>Nid-de-poule dangereux</td>
+                <td>Rabat Médina</td>
+                <td><span class="status assigned">Affectée</span></td>
+                <td>17/11/2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </main>
+    </section>
+    <!-- AGENT -->
+    <section class="dashboard">
+      <aside class="sidebar">
+        <div class="brand sidebrand">
+          <span class="logo">🏙️</span
+          ><span>Mdinti <b>+</b><small>Agent</small></span>
+        </div>
+        <nav>
+          <a class="selected">▣ Mes missions</a><a>▤ Mes réclamations</a
+          ><a>📍 Carte des problèmes</a><a>▧ Compte-rendu</a
+          ><a>♧ Notifications</a><a>♙ Mon profil</a><a>⇥ Déconnexion</a>
+        </nav>
+      </aside>
+      <main class="dashmain">
+        <header class="dashhead">
+          <div>
+            <h1>▣ Mes missions</h1>
+            <p>Consultez et traitez vos réclamations</p>
+          </div>
+        </header>
+        <div class="metric-grid">
+          <article class="metric">
+            <span class="metric-icon blue">▤</span>
+            <div><b>25</b><small>Mes réclamations</small></div>
+          </article>
+          <article class="metric">
+            <span class="metric-icon green">✓</span>
+            <div><b>18</b><small>Résolues</small></div>
+          </article>
+          <article class="metric">
+            <span class="metric-icon orange">◷</span>
+            <div><b>7</b><small>En cours</small></div>
+          </article>
+          <article class="metric">
+            <span class="metric-icon purple">★</span>
+            <div><b>0</b><small>Urgentes</small></div>
+          </article>
+        </div>
+        <div class="agent-grid">
+          <article class="panel">
+            <h2>▤ Mes réclamations récentes</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Description</th>
+                  <th>Catégorie</th>
+                  <th>Localisation</th>
+                  <th>Statut</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lampe en panne</td>
+                  <td>💡 Éclairage</td>
+                  <td>Hay Riad</td>
+                  <td><span class="status pending">En cours</span></td>
+                  <td><button class="btn-sm">Traiter</button></td>
+                </tr>
+                <tr>
+                  <td>Dépôt sauvage</td>
+                  <td>🗑 Déchets</td>
+                  <td>Agdal</td>
+                  <td><span class="status assigned">Affectée</span></td>
+                  <td><button class="btn-sm">Traiter</button></td>
+                </tr>
+                <tr>
+                  <td>Fuite d'eau</td>
+                  <td>💧 Eau</td>
+                  <td>Rabat Médina</td>
+                  <td><span class="status pending">En cours</span></td>
+                  <td><button class="btn-sm">Traiter</button></td>
+                </tr>
+                <tr>
+                  <td>Nid-de-poule</td>
+                  <td>🚧 Voirie</td>
+                  <td>Souissi</td>
+                  <td><span class="status new">Nouveau</span></td>
+                  <td><button class="btn-sm">Traiter</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="panel">
+            <h2>📍 Ma carte des missions</h2>
+            <div class="map-placeholder">
+              <span>📍</span><span>📍</span><span>📍</span><span>📍</span
+              ><span>📍</span><b>🗺️ Souissi</b>
+            </div>
+            <h2>Notifications récentes</h2>
+            <div class="notice">
+              ✅ Votre réclamation #1249 a été résolue.<small>Il y a 1h</small>
+            </div>
+            <div class="notice">
+              ℹ️ Une nouvelle mission vous a été assignée.<small
+                >Il y a 2h</small
+              >
+            </div>
+          </article>
+        </div>
+      </main>
+    </section>
+    <!-- PUBLIC LANDING + AUTH PREVIEW -->
+    <section class="topnav" id="public-home">
+      <a class="brand"
+        ><img class="brand-logo logo-blue" src="logo-bleu.png" alt="Mdinti + Rabat" /></a
+      >
+      <div class="navlinks">
+        <a class="active">Accueil</a><a>Comment ça marche ?</a
+        ><a>Réclamations</a><a>Carte des problèmes</a><a>À propos</a>
+      </div>
+      <div class="navbuttons">
+        <a class="btn-outline">Connexion</a><a class="btn">Inscription</a>
+      </div>
+    </section>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="pill">✨ Une ville plus connectée</span>
+        <h1>Ensemble,<br />construisons une ville <span>meilleure.</span></h1>
+        <p>
+          Signalez les problèmes de votre quartier et suivez leur résolution en
+          toute simplicité.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#complaint-page">📣 Signaler un problème →</a
+          ><a class="btn-outline">▷ Découvrir la plateforme</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="photo-caption">Rabat · Une ville connectée</div>
+      </div>
+    </section>
+    <div class="stats-strip">
+      <div><b>1 250</b><small>Réclamations</small></div>
+      <div><b class="green">980</b><small>Problèmes résolus</small></div>
+      <div><b class="orange">270</b><small>En cours</small></div>
+      <div><b class="purple">8 500</b><small>Citoyens engagés</small></div>
+    </div>
+    <section class="how">
+      <h2>Comment ça marche ?</h2>
+      <p class="muted">
+        Quelques étapes simples pour améliorer votre quartier.
+      </p>
+      <div class="steps">
+        <article>
+          <div class="step-icon">📱</div>
+          <h3>1. Signalez un problème</h3>
+          <p>
+            Décrivez le problème, ajoutez une photo et indiquez sa localisation.
+          </p>
+        </article>
+        <article>
+          <div class="step-icon">🦺</div>
+          <h3>2. Nos agents interviennent</h3>
+          <p>La demande est transmise au service concerné.</p>
+        </article>
+        <article>
+          <div class="step-icon">✅</div>
+          <h3>3. Suivez la résolution</h3>
+          <p>Recevez des notifications et consultez l'avancement.</p>
+        </article>
+      </div>
+    </section>
+    <section class="join">
+      <div>
+        <h2>Votre quartier mérite mieux.</h2>
+        <p>Rejoignez la communauté Mdinti +.</p>
+        <a class="btn">Créer mon compte →</a>
+      </div>
+      <div class="mini-map">📍　📍　🗺️　📍</div>
+    </section>
+    <section class="auth-page">
+      <div class="auth-shell">
+        <div class="auth-photo">
+          <h2>
+            Rejoignez Mdinti +<br />et participez à l'amélioration de votre
+            ville.
+          </h2>
+        </div>
+        <form class="auth-card">
+          <h1>Créer un compte</h1>
+          <p>Rejoignez notre plateforme en quelques clics</p>
+          <label>Nom complet<input placeholder="Nom complet" /></label
+          ><label>Adresse e-mail<input placeholder="Adresse e-mail" /></label
+          ><label
+            >Numéro de téléphone<input
+              placeholder="Numéro de téléphone" /></label
+          ><label
+            >Ville<select>
+              <option>Rabat</option>
+              <option>Salé</option>
+              <option>Témara</option>
+            </select></label
+          ><label>Quartier<input placeholder="Quartier" /></label
+          ><label>Mot de passe<input placeholder="Mot de passe" /></label
+          ><label class="check"
+            ><input type="checkbox" /> J'accepte les conditions
+            d'utilisation.</label
+          ><button class="btn full" type="button">Créer mon compte →</button>
+        </form>
+      </div>
+    </section>
+    <section class="auth-page">
+      <div class="auth-shell">
+        <div class="auth-photo sunset">
+          <h2>Mdinti +<br />Une ville plus connectée, une vie meilleure.</h2>
+        </div>
+        <form class="auth-card">
+          <h1>Connexion</h1>
+          <p>Accédez à votre espace</p>
+          <label>Adresse e-mail<input placeholder="Adresse e-mail" /></label
+          ><label>Mot de passe<input placeholder="Mot de passe" /></label
+          ><label class="check"
+            ><input type="checkbox" /> Se souvenir de moi</label
+          ><button class="btn full" type="button">Se connecter →</button>
+          <p class="bottom-note">Pas encore de compte ? <a> S'inscrire</a></p>
+        </form>
+      </div>
+    </section>
+    <!-- PAGE MAQUETTE : NOUVELLE RECLAMATION -->
+    <section class="complaint-page" id="complaint-page">
+      <div class="complaint-shell">
+        <header class="complaint-header">
+          <a href="#public-home" class="back-link">← Retour à l'accueil</a>
+          <h1>Créer une nouvelle réclamation</h1>
+          <p>
+            Signalez un problème dans votre quartier et aidez-nous à améliorer
+            votre ville.
+          </p>
+        </header>
+        <form class="complaint-form">
+          <label class="photo-upload"
+            ><span class="photo-icon">▧</span
+            ><strong>Ajouter une photo du problème</strong
+            ><small>Appuyez pour ajouter une image</small
+            ><input type="file" accept="image/*"
+          /></label>
+          <label
+            >Catégorie<select>
+              <option>Sélectionnez une catégorie</option>
+              <option>Voirie / Nid-de-poule</option>
+              <option>Éclairage public</option>
+              <option>Propreté / Déchets</option>
+              <option>Eau / Fuite</option>
+              <option>Espaces verts</option>
+              <option>Autre</option>
+            </select></label
+          >
+          <label
+            >Adresse du problème<input
+              type="text"
+              placeholder="Ex. : Rue 1, Hay Riad"
+          /></label>
+          <label
+            >Description<textarea
+              rows="4"
+              placeholder="Décrivez le problème..."
+            ></textarea>
+          </label>
+          <label class="map-label"
+            >Localisation
+            <small>Confirmez l'emplacement du problème</small></label
+          >
+          <div class="complaint-map">
+            <div class="map-road road-a"></div>
+            <div class="map-road road-b"></div>
+            <div class="map-road road-c"></div>
+            <span class="pin">📍</span
+            ><span class="map-place">Rabat · Maroc</span>
+          </div>
+          <button type="button" class="btn full">
+            Envoyer la réclamation →
+          </button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      © 2026 Mdinti + · Rabat · Une ville connectée, une communauté engagée
+    </footer>
+  </body>
+</html>
